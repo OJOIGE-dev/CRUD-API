@@ -8,14 +8,14 @@ const products = [
     {
         id: 1,
         name: "Laptop",
-        price: "250000",
+        price: 250000,
         manufacturer: "Dell",
         color: "Silver"
     },
     {
         id: 2,
         name: "Phone",
-        price: "150000",
+        price: 150000,
         manufacturer: "Samsung",
         color: "Black" 
 
@@ -26,8 +26,17 @@ const products = [
         price: 25000,
         manufacturer: "Sony",
         color: "White"
-    }
+    
+    },
+    {
+        id: 4,
+        name: "Smartwatch",
+        price: 50000,
+        manufacturer: "Apple",
+        color: "Space Gray"
+    } 
 ];
+
 
 // 2. Middleware
 app.use(express.json());
